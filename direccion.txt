@@ -1,6 +1,6 @@
 Centro: Facultad de Ciencias
 Calle: Avenida de los Castros
 Número: 48
-CP: 39005
+CP2: 39005
 Ciudad: Santander
 Provincia: Cantabria
