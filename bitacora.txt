@@ -38,4 +38,14 @@
 23 stash pop + add + commit "Paso 23"
                               Paso 23: Recuperar cambios guardados con stash,
                               añadir y commitear
-
+24 checkout master
+25 merge RamaD
+26 merge RamaC               Paso 25: fusionar RamaC en main, se produce un conflicto
+                              en el archivo direccion.txt porque ambas ramas han modificado
+                              la misma línea (CP). Resolver el conflicto dejando
+                              el CP de RamaC. Esta fusión es recursiva porque hay
+                              commits nuevos en main desde que se creó RamaC.
+27 tag -a Conseguido -m "Conseguido" master
+                              Paso 27: Crear etiqueta anotada "Conseguido" en el commit
+                              actual de la rama master.
+28 add + commit "Paso 29"
