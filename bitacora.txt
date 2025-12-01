@@ -8,3 +8,6 @@
 ====== ============================ ================================
 01     clone
 02 add + commit "Paso 03"
+09 checkout RamaB
+10 edit direccion.txt                especificar dirección
+11 add + commit "Paso 11"
