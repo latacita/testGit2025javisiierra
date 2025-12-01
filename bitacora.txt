@@ -8,3 +8,8 @@
 ====== ============================ ================================
 01     clone
 02 add + commit "Paso 03"
+03 branch RamaA
+04 branch RamaB
+05 checkout RamaA
+07 edit direccion.txt         Paso 07: especificar direccion
+08 add + commit "Paso 08"
