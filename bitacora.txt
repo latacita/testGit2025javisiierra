@@ -25,3 +25,17 @@
                               la calle de RamaB. Esta fusión es recursiva porque hay
                               commits nuevos en main desde que se creó RamaB.
 15 add + commit "Paso 15"
+16 branch RamaC
+17 checkout RamaC
+18 edit direccion.txt         Paso 18: añadir un 2 en CP
+19 stash + branch RamaD + push --set-upstream origin RamaD + checkout RamaD
+                              Paso 19: Guardar cambios con stash de la RamaC,
+                              crear, subir RamaD al repositorio remoto y
+                              cambiar a RamaD
+20 edit calificacion.txt     Paso 20: añadir calificación
+21 add + commit "Paso 21"
+22 checkout RamaC
+23 stash pop + add + commit "Paso 23"
+                              Paso 23: Recuperar cambios guardados con stash,
+                              añadir y commitear
+
